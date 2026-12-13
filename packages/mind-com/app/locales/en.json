@@ -3,7 +3,6 @@
     "switchLanguage": "Switch language",
     "brandLabel": "Mind.com home",
     "blog": "Blog",
-    "signIn": "Sign in",
     "newVersion": "New version",
     "toggleTheme": "Toggle theme"
   },
@@ -165,7 +164,6 @@
       "headlinePart2": "for borderless",
       "headlinePart3": "conversation",
       "productLine": "The product lives at",
-      "openProduct": "New version",
       "getStarted": "Get started",
       "letsTalk": "Let's Talk",
       "entityEuRole": "EU IP holder",
