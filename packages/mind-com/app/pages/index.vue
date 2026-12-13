@@ -9,10 +9,6 @@ const config = useRuntimeConfig()
 const siteUrl = config.public.siteUrl
 const productUrl = config.public.productUrl
 
-// "legacy" → the ~1y inter.mind.com cohort, "new" → everyone else (and bots).
-// Resolved server-side in server/middleware/audience.ts. See useAudience().
-const audience = useAudience()
-
 const metaTitle = computed(() => t("home.metaTitle"))
 const metaDescription = computed(() => t("home.metaDescription"))
 const ogImage = `${siteUrl}/og-cover.png`
@@ -63,6 +59,5 @@ useHead({
 </script>
 
 <template>
-  <HomeLegacy v-if="audience === 'legacy'" />
-  <HomeDefault v-else />
+  <HomeDefault />
 </template>

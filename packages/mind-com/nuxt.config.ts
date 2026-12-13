@@ -40,9 +40,6 @@ export default defineNuxtConfig({
     public: {
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL ?? "https://mind.com",
       productUrl: process.env.NUXT_PUBLIC_PRODUCT_URL ?? "https://intermind.com",
-      signInUrl:
-        process.env.NUXT_PUBLIC_SIGN_IN_URL ??
-        "https://id.inter.mind.com/realms/vca/protocol/openid-connect/auth?client_id=vca&scope=openid&response_type=code&state=oZ19WALjY1nJd83Rbwfeu&redirect_uri=https%3A%2F%2Finter.mind.com%2Fauth%2Fcallback&ui_locales=en",
       // Cloudflare Turnstile site key (public by design). Empty disables the
       // widget; server/utils/lead-guard.ts fails open to match.
       turnstileSiteKey: process.env.NUXT_PUBLIC_TURNSTILE_SITE_KEY ?? "",
@@ -55,7 +52,7 @@ export default defineNuxtConfig({
     indexable: process.env.VERCEL_ENV === "production",
   },
 
-  // Internationalization (i18n). Locales mirror the product (inter.mind.com)
+  // Internationalization (i18n). Locales mirror the product (intermind.com)
   // so a visitor landing on either property gets the same language set. UI
   // strings live in app/locales/<code>.json; content is mirrored under
   // content/<code>/{blog,legal}/ by scripts/i18n-translate-content.ts.

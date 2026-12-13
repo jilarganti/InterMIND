@@ -1,10 +1,7 @@
 <script setup lang="ts">
 import { entitiesWithRoles } from "~/utils/legal-entities"
-// Default homepage — what new / unknown visitors and bots see (audience === "new").
-// Deliberately free of any "old version" framing: the only product it surfaces is
-// the current one (productUrl → intermind.com) with a neutral CTA, and the layout
-// hides the legacy inter.mind.com "Sign in". Content here is a first cut meant to
-// diverge further from HomeLegacy as the new-visitor story is designed.
+// The homepage. The only product it surfaces is the current one
+// (productUrl → intermind.com) with a neutral CTA.
 const { t } = useI18n({ useScope: "global" })
 const localePath = useLocalePath()
 const config = useRuntimeConfig()
