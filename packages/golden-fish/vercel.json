@@ -4,7 +4,7 @@
 
   "redirects": [
     {
-      "source": "/",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "goldenfish.ae" }],
       "destination": "https://mind.com/",
       "statusCode": 308
